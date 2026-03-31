@@ -24,7 +24,7 @@ The Campus Course & Records Manager (CCRM) is a console-based Java SE applicatio
 ### Steps
 1.  **Clone the Repository:**
     ```bash
-    git clone <https://github.com/mohammedsohail123/CCRM-Java-project>
+    git clone <https://github.com/shauryaaagupta/JAVA-Project-Shaurya-Gupta>
     cd ccrm-java-project
     ```
 2.  **Open in IntelliJ IDEA:**
